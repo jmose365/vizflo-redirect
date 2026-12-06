@@ -45,7 +45,7 @@
     .from s { color: var(--dim); text-decoration-thickness: 2px; }
     .logo {
       font-family: "Syne", "Helvetica Neue", Arial, sans-serif; font-weight: 800; letter-spacing: -0.03em;
-      font-size: clamp(38px, 12vw, 128px); line-height: 1; margin: 6px 0 22px; white-space: nowrap;
+      font-size: clamp(30px, 10vw, 96px); line-height: 1.05; margin: 10px 0 24px; white-space: nowrap; display: inline-block; max-width: 100%;
     }
     .logo span { color: var(--teal); text-shadow: 0 0 40px rgba(0,212,170,0.45); }
     h1 { font-family: "Syne", "Helvetica Neue", Arial, sans-serif; font-size: clamp(24px, 5.5vw, 38px); line-height: 1.15; margin-bottom: 14px; }
@@ -76,7 +76,7 @@
     <div class="card">
       <span class="moved">We've moved</span>
       <p class="from"><s>VizFlo</s> is now part of</p>
-      <div class="logo" aria-label="MoseCreativ">Mose<span>Creativ</span></div>
+      <div class="logo" id="logo" aria-label="MoseCreativ">Mose<span>Creativ</span></div>
       <h1>Same AI know-how. New home.</h1>
       <p class="sub">VizFlo's AI agents and automation now live at MoseCreativ, a Detroit studio that builds AI receptionists, follow-up systems, websites and custom software for businesses.</p>
       <a class="btn" id="go" href="https://mosecreativ.com/?utm_source=vizflo&amp;utm_medium=redirect">
@@ -95,6 +95,16 @@
   <footer>&copy; MoseCreativ. VizFlo is now part of MoseCreativ.</footer>
   <script>
     (function () {
+      // Shrink the logo until it fits its card, whatever font the device ends up using
+      var logo = document.getElementById('logo');
+      var fit = function () {
+        logo.style.fontSize = '';
+        var box = logo.parentNode.clientWidth - 8, size = parseFloat(getComputedStyle(logo).fontSize), guard = 0;
+        while (logo.scrollWidth > box && size > 20 && guard < 60) { size -= 2; logo.style.fontSize = size + 'px'; guard++; }
+      };
+      fit();
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      window.addEventListener('resize', fit);
       var DEST = document.getElementById('go').href;
       var s = 8, secEl = document.getElementById('sec'), countEl = document.getElementById('count');
       var timer = setInterval(function () {
