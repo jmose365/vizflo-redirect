@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>VizFlo is now part of MoseCreativ</title>
+  <meta name="description" content="VizFlo is now part of MoseCreativ, a Detroit studio building AI systems, websites and custom software for businesses.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://mosecreativ.com/">
+  <meta name="theme-color" content="#0a0b10">
+  <noscript><meta http-equiv="refresh" content="8;url=https://mosecreativ.com/?utm_source=vizflo&amp;utm_medium=redirect"></noscript>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#0a0b10; --card:#14161f; --line:rgba(255,255,255,0.1); --text:#f4f5f8; --muted:#a3a8b8; --dim:#6f7486; --teal:#00d4aa; --purple:#6c63ff; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: var(--bg); color: var(--text);
+      font-family: "Outfit", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased;
+      min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; overflow-x: hidden;
+    }
+    .topbar {
+      background: var(--teal); color: #04140f; text-align: center; font-weight: 700;
+      font-size: 15px; padding: 12px 16px; letter-spacing: .02em;
+    }
+    .topbar a { color: #04140f; }
+    main {
+      flex: 1; display: flex; align-items: flex-start; justify-content: center; padding: 28px 16px 48px;
+      position: relative; overflow: hidden;
+    }
+    main::before { content:""; position:absolute; top:-30%; left:50%; width:900px; height:900px; transform:translateX(-50%);
+      background: radial-gradient(circle, rgba(0,212,170,0.18), transparent 60%); pointer-events:none; }
+    main::after { content:""; position:absolute; bottom:-40%; right:-20%; width:700px; height:700px;
+      background: radial-gradient(circle, rgba(108,99,255,0.14), transparent 60%); pointer-events:none; }
+    .card {
+      position: relative; z-index: 1; width: 100%; max-width: 880px; text-align: center; margin: auto;
+      padding: 40px 16px; border-radius: 28px; border: 1px solid rgba(0,212,170,0.4);
+      background: rgba(20,22,31,0.85); box-shadow: 0 30px 90px rgba(0,0,0,0.5), 0 0 80px rgba(0,212,170,0.08);
+    }
+    .moved { display:inline-block; font-size: 13px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
+      color: var(--teal); padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(0,212,170,0.4); background: rgba(0,212,170,0.08); margin-bottom: 26px; }
+    .from { font-size: 18px; color: var(--muted); margin-bottom: 10px; }
+    .from s { color: var(--dim); text-decoration-thickness: 2px; }
+    .logo {
+      font-family: "Syne", "Helvetica Neue", Arial, sans-serif; font-weight: 800; letter-spacing: -0.03em;
+      font-size: clamp(38px, 12vw, 128px); line-height: 1; margin: 6px 0 22px; white-space: nowrap;
+    }
+    .logo span { color: var(--teal); text-shadow: 0 0 40px rgba(0,212,170,0.45); }
+    h1 { font-family: "Syne", "Helvetica Neue", Arial, sans-serif; font-size: clamp(24px, 5.5vw, 38px); line-height: 1.15; margin-bottom: 14px; }
+    p.sub { color: var(--muted); font-size: 18px; line-height: 1.55; max-width: 600px; margin: 0 auto 30px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height: 60px; padding: 0 34px;
+      border-radius: 14px; font-size: 19px; font-weight: 700; text-decoration: none; background: var(--teal); color: #04140f;
+      box-shadow: 0 10px 40px rgba(0,212,170,0.3); transition: transform .15s ease; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn svg { width: 22px; height: 22px; }
+    .count { margin-top: 18px; color: var(--dim); font-size: 15px; min-height: 22px; }
+    .count strong { color: var(--text); }
+    .bar { height: 4px; max-width: 320px; margin: 12px auto 0; border-radius: 4px; background: rgba(255,255,255,0.08); overflow: hidden; }
+    .bar i { display:block; height:100%; width:0; background: linear-gradient(90deg, var(--teal), var(--purple)); animation: fill 8s linear forwards; }
+    @keyframes fill { to { width: 100%; } }
+    .stay { margin-top: 14px; font-size: 14px; }
+    .stay button { background:none; border:0; color: var(--dim); text-decoration: underline; cursor:pointer; font: inherit; padding: 8px; }
+    .alt { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 16px; }
+    .alt a { color: var(--teal); font-weight: 600; text-decoration: none; white-space: nowrap; }
+    .vanity { display:block; font-size: 12px; letter-spacing: .16em; color: var(--dim); margin-top: 4px; }
+    footer { text-align:center; color: var(--dim); font-size: 13px; padding: 18px 16px 24px; }
+    @media (min-width: 720px) { .card { padding: 64px 48px; } .topbar { font-size: 16px; } }
+    @media (prefers-reduced-motion: reduce) { .bar i { animation: none; width: 100%; } .btn { transition: none; } }
+  </style>
+</head>
+<body>
+  <div class="topbar">VizFlo has moved. You're being taken to <a href="https://mosecreativ.com/?utm_source=vizflo&amp;utm_medium=redirect">mosecreativ.com</a></div>
+  <main>
+    <div class="card">
+      <span class="moved">We've moved</span>
+      <p class="from"><s>VizFlo</s> is now part of</p>
+      <div class="logo" aria-label="MoseCreativ">Mose<span>Creativ</span></div>
+      <h1>Same AI know-how. New home.</h1>
+      <p class="sub">VizFlo's AI agents and automation now live at MoseCreativ, a Detroit studio that builds AI receptionists, follow-up systems, websites and custom software for businesses.</p>
+      <a class="btn" id="go" href="https://mosecreativ.com/?utm_source=vizflo&amp;utm_medium=redirect">
+        Go to MoseCreativ
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <p class="count" id="count" aria-live="polite">Taking you there in <strong id="sec">8</strong> seconds</p>
+      <div class="bar" id="bar"><i></i></div>
+      <p class="stay"><button type="button" id="stay">Stay on this page</button></p>
+      <p class="alt">Want to hear what we build? Call our AI anytime
+        <span class="vanity">313-TALK-292</span>
+        <a href="tel:+13138255292">313-825-5292</a>
+      </p>
+    </div>
+  </main>
+  <footer>&copy; MoseCreativ. VizFlo is now part of MoseCreativ.</footer>
+  <script>
+    (function () {
+      var DEST = document.getElementById('go').href;
+      var s = 8, secEl = document.getElementById('sec'), countEl = document.getElementById('count');
+      var timer = setInterval(function () {
+        s--;
+        if (s <= 0) { clearInterval(timer); window.location.replace(DEST); return; }
+        secEl.textContent = s;
+      }, 1000);
+      document.getElementById('stay').addEventListener('click', function () {
+        clearInterval(timer);
+        countEl.textContent = 'Redirect paused. Use the button above whenever you are ready.';
+        document.getElementById('bar').style.display = 'none';
+        this.style.display = 'none';
+      });
+    })();
+  </script>
+</body>
+</html>
